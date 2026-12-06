@@ -1,6 +1,6 @@
 import {LoginForm} from "@/components/login-form.tsx";
 
-const Login = () => {
+const LoginPage = () => {
     return (
         <div className="flex min-h-svh w-full items-center justify-center p-6 md:p-10">
             <div className="w-full max-w-sm">
@@ -9,4 +9,4 @@ const Login = () => {
         </div>
     )
 }
-export default Login;
+export default LoginPage;
